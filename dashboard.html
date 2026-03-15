@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет объекта — Школа 600 мест, Тихвин</title>
+  <meta name="description" content="Личный кабинет цифрового паспорта объекта: школа на 600 мест в г. Тихвин.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">Ш</span>
+        <span>
+          <div style="font-size:13px;color:var(--muted);font-weight:600;">Цифровой паспорт объекта</div>
+          <div>Школа на 600 мест · Тихвин</div>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="#project">О проекте</a>
+        <a href="#docs">Документация</a>
+        <a href="#build">Строительство</a>
+        <a href="#materials">Материалы</a>
+        <a href="#ops">Эксплуатация</a>
+      </nav>
+      <a class="btn btn-sm" href="index.html">На главную</a>
+    </div>
+  </header>
+
+  <div class="subnav">
+    <div class="container">
+      <a href="#project">О проекте</a>
+      <a href="#docs">Документация</a>
+      <a href="#build">Строительство</a>
+      <a href="#materials">Материалы и оборудование</a>
+      <a href="#ops">Эксплуатация</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="dashboard-hero">
+      <div class="container dashboard-top">
+        <div class="card dashboard-copy">
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            <span class="badge badge-green" id="role-badge">Роль: Заказчик</span>
+            <span class="badge badge-line">Статус объекта: В стадии проектирования</span>
+          </div>
+          <h1>Личный кабинет объекта</h1>
+          <p>
+            В закрытой части портала собраны проектные данные, документация,
+            контроль хода реализации, материалы и оборудование, а также сведения,
+            которые будут передаваться в эксплуатацию после завершения объекта.
+          </p>
+          <div class="dashboard-tools">
+            <div class="search-shell" style="min-width:min(100%, 460px);flex:1;">
+              <span>🔎</span>
+              <input id="site-search" type="search" placeholder="Поиск по документам, разделам, материалам и оборудованию...">
+            </div>
+            <select id="role-switcher" class="select" style="max-width:240px;">
+              <option value="public">Публичный доступ</option>
+              <option value="customer">Заказчик</option>
+              <option value="contractor">Подрядчик</option>
+              <option value="operator">Эксплуатация</option>
+            </select>
+          </div>
+          <div class="status-grid">
+            <div class="status-card">
+              <div style="font-size:13px;color:var(--muted);">План готовности</div>
+              <div style="margin-top:8px;font-size:26px;font-weight:800;">78%</div>
+              <div class="progress" style="margin-top:12px;"><span style="width:78%"></span></div>
+            </div>
+            <div class="status-card">
+              <div style="font-size:13px;color:var(--muted);">Факт готовности</div>
+              <div style="margin-top:8px;font-size:26px;font-weight:800;">72%</div>
+              <div class="progress" style="margin-top:12px;"><span style="width:72%"></span></div>
+            </div>
+            <div class="status-card">
+              <div style="font-size:13px;color:var(--muted);">Контакт по объекту</div>
+              <div style="margin-top:8px;font-size:18px;font-weight:800;">school600@project.local</div>
+              <div style="margin-top:10px;color:var(--muted);font-size:14px;">Единая точка связи с ГИПом</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card dashboard-visual">
+          <img class="hero-image" style="min-height:330px;height:330px;" src="assets/images/school-board.jpg" alt="Проект школы">
+          <div class="tabs" style="margin-top:14px;">
+            <button class="tab active">Дашборд</button>
+            <button class="tab">Документация</button>
+            <button class="tab">Строительство</button>
+            <button class="tab">Эксплуатация</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" class="dashboard-section">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="о проекте показатели площадь этажность вместимость архитектура 3d">
+          <h3>О проекте</h3>
+          <p>
+            Современная школа для Тихвинского района Ленинградской области.
+            Проект включает архитектуру, конструктивные решения, инженерные системы,
+            материалы и данные для дальнейшей эксплуатации в единой цифровой среде.
+          </p>
+          <div class="dashboard-grid-3" style="margin-top:16px;">
+            <div class="info-tile"><h4>600</h4><p>учащихся</p></div>
+            <div class="info-tile"><h4>682</h4><p>вместимость</p></div>
+            <div class="info-tile"><h4>3 + техэтаж</h4><p>этажность</p></div>
+            <div class="info-tile"><h4>20 832 м²</h4><p>общая площадь</p></div>
+            <div class="info-tile"><h4>28 030 м²</h4><p>площадь участка</p></div>
+            <div class="info-tile"><h4>Энергоэффективность</h4><p>материалы и решения с учётом будущей эксплуатации</p></div>
+          </div>
+        </div>
+        <div class="card panel" data-search="3d модель тур классы спортзал техэтаж">
+          <h3>3D-модель объекта</h3>
+          <p>
+            Раздел для подключения 3D-просмотра модели, панорам по помещениям и визуального анализа объекта.
+            В рабочей версии портала здесь может быть размещён просмотр архитектурной и инженерной модели.
+          </p>
+          <div class="dashboard-grid-3" style="margin-top:18px;">
+            <div class="info-tile"><h4>Классы</h4><p>Учебные блоки и сценарии использования</p></div>
+            <div class="info-tile"><h4>Спортзал</h4><p>Общий объём и связи с общественными зонами</p></div>
+            <div class="info-tile"><h4>Техэтаж</h4><p>Инженерные помещения и вертикальные связи</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="docs" class="dashboard-section" data-role="customer contractor operator">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="документация рд чертежи pdf dwg журнал изменений версии">
+          <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;">
+            <div>
+              <h3>Документация</h3>
+              <p>Дерево файлов по разделам проекта с версионностью, журналом изменений и скачиванием материалов.</p>
+            </div>
+            <span class="badge badge-green">Закрытый раздел</span>
+          </div>
+          <div class="docs-tree" style="margin-top:16px;">
+            <div class="doc-item searchable" data-search="ар архитектурные решения pdf актуально">
+              <div>
+                <div class="doc-title">АР / Архитектурные решения / Генеральный комплект</div>
+                <div class="meta">PDF · DWG · 245 МБ</div>
+              </div>
+              <div><span class="status-pill actual">Актуально</span></div>
+              <div class="meta">обновлено 12.03.2026</div>
+              <div><a class="btn btn-sm" href="#">Скачать</a></div>
+            </div>
+            <div class="doc-item searchable" data-search="кр конструктив pdf архив">
+              <div>
+                <div class="doc-title">КР / Конструктив / Редакция 02</div>
+                <div class="meta">PDF · 110 МБ</div>
+              </div>
+              <div><span class="status-pill archive">Архив</span></div>
+              <div class="meta">редакция от 28.02.2026</div>
+              <div><a class="btn btn-sm" href="#">Открыть</a></div>
+            </div>
+            <div class="doc-item searchable" data-search="иос инженерные системы вентиляция вк pdf актуально">
+              <div>
+                <div class="doc-title">ИОС / Инженерные системы / Вентиляция и ВК</div>
+                <div class="meta">PDF · DWG · 164 МБ</div>
+              </div>
+              <div><span class="status-pill actual">Актуально</span></div>
+              <div class="meta">обновлено 11.03.2026</div>
+              <div><a class="btn btn-sm" href="#">Скачать</a></div>
+            </div>
+            <div class="doc-item searchable" data-search="исполнительная документация акты скрытых работ">
+              <div>
+                <div class="doc-title">Исполнительная документация / Акты скрытых работ</div>
+                <div class="meta">PDF · ZIP</div>
+              </div>
+              <div><span class="status-pill private">По роли</span></div>
+              <div class="meta">доступ после сдачи</div>
+              <div><a class="btn btn-sm" href="#">Открыть</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card panel" data-search="журнал изменений загрузил обновил чертеж">
+          <h3>Журнал изменений</h3>
+          <div class="log-list" style="margin-top:16px;">
+            <div class="log-row searchable" data-search="гип загрузил ар витражный узел">
+              <strong>Загружён новый узел витражной группы входа</strong>
+              <small>ГИП · 12.03.2026 · раздел АР</small>
+            </div>
+            <div class="log-row searchable" data-search="вк замена спецификация оборудования">
+              <strong>Обновлена спецификация оборудования ВК</strong>
+              <small>Главный инженер проекта · 11.03.2026 · раздел ИОС</small>
+            </div>
+            <div class="log-row searchable" data-search="кр архив старая версия плита">
+              <strong>Редакция 02 раздела КР переведена в архив</strong>
+              <small>Руководитель раздела · 28.02.2026</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="build" class="dashboard-section">
+      <div class="container grid" style="gap:20px;">
+        <div class="dashboard-grid-2">
+          <div class="card panel" data-search="строительство фотохроника график работ гант бюджет новости">
+            <h3>Строительство</h3>
+            <p>Раздел для контроля хода работ: фотофиксация, новости, график этапов, план / факт и ключевые показатели бюджета.</p>
+            <div class="log-list" style="margin-top:16px;">
+              <div class="log-row searchable" data-search="новость экспертиза завершена">
+                <strong>Завершена сборка обновлённого пакета на экспертизу</strong>
+                <small>Последнее событие · 14.03.2026</small>
+              </div>
+              <div class="log-row searchable" data-search="новость подготовка документации подрядчик">
+                <strong>Подготовлен комплект для передачи подрядной организации</strong>
+                <small>Событие · 10.03.2026</small>
+              </div>
+              <div class="log-row searchable" data-search="новость обновлены тэги стоимости">
+                <strong>Обновлён укрупнённый бюджет и структура стоимости</strong>
+                <small>Событие · 07.03.2026</small>
+              </div>
+            </div>
+          </div>
+          <div class="card panel" data-role="customer contractor" data-search="график ганта этапы сроки">
+            <h3>График работ</h3>
+            <div class="gantt" style="margin-top:16px;">
+              <div class="gantt-row"><div>Проектирование</div><div class="gantt-track"><span class="gantt-bar" style="left:0;width:44%"></span></div></div>
+              <div class="gantt-row"><div>Экспертиза</div><div class="gantt-track"><span class="gantt-bar" style="left:28%;width:20%"></span></div></div>
+              <div class="gantt-row"><div>Подготовка к стройке</div><div class="gantt-track"><span class="gantt-bar" style="left:48%;width:18%"></span></div></div>
+              <div class="gantt-row"><div>Строительно-монтажные работы</div><div class="gantt-track"><span class="gantt-bar" style="left:62%;width:28%"></span></div></div>
+              <div class="gantt-row"><div>Ввод и эксплуатация</div><div class="gantt-track"><span class="gantt-bar" style="left:89%;width:10%"></span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid-2">
+          <div class="card panel" data-search="бюджет стоимость смр оборудование пир">
+            <h3>Укрупнённый бюджет</h3>
+            <div class="budget-grid" style="margin-top:18px;">
+              <div class="budget-card searchable" data-search="смр строительно монтажные работы стоимость"><div class="meta">СМР</div><strong>1,62 млрд</strong></div>
+              <div class="budget-card searchable" data-search="оборудование мебель техника"><div class="meta">Оборудование</div><strong>0,38 млрд</strong></div>
+              <div class="budget-card searchable" data-search="пир проектные работы"><div class="meta">ПИР и сопровождение</div><strong>0,18 млрд</strong></div>
+            </div>
+            <p style="margin-top:14px;">Раздел поддерживает публикацию укрупнённых показателей, детализации затрат и динамики стоимости по этапам реализации.</p>
+          </div>
+          <div class="card panel" data-search="фотохроника галерея стройка">
+            <h3>Фото-хроника / видео-мониторинг</h3>
+            <div class="photo-feed" style="margin-top:16px;">
+              <article class="photo-card searchable" data-search="март 2026 визуализация главного входа">
+                <img src="assets/images/school-hero.jpg" alt="Главный вход">
+                <div class="caption"><strong>Главный вход</strong><small>Март 2026 · визуальный контроль образа объекта</small></div>
+              </article>
+              <article class="photo-card searchable" data-search="март 2026 общий планшет объекта">
+                <img src="assets/images/school-board.jpg" alt="Общий планшет">
+                <div class="caption"><strong>Общий планшет проекта</strong><small>Март 2026 · текущая сводная подача</small></div>
+              </article>
+              <article class="photo-card searchable" data-search="видео мониторинг камера стройки">
+                <img src="assets/images/school-hero.jpg" alt="Видео мониторинг">
+                <div class="caption"><strong>Камера / видео-отчёт</strong><small>Ссылка на live-камеру или ежемесячный отчёт</small></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="materials" class="dashboard-section">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="материалы фасад окна полы кровля отделка каталог">
+          <h3>Материалы</h3>
+          <p>Каталог применённых материалов нужен для заказчика, стройки и эксплуатации: он показывает, из чего выполнен объект и что потребуется дальше для обслуживания.</p>
+          <div class="material-grid" style="margin-top:16px;">
+            <article class="material-card searchable" data-search="фасад панели зелёный светлый фасад">
+              <h4>Фасад</h4>
+              <ul>
+                <li>Светлая основная плоскость</li>
+                <li>Зелёные акцентные объёмы</li>
+                <li>Карточка решения с местом применения</li>
+              </ul>
+            </article>
+            <article class="material-card searchable" data-search="окна витражи алюминий">
+              <h4>Окна и витражи</h4>
+              <ul>
+                <li>Витражная группа главного входа</li>
+                <li>Паспорт, марка и рекомендации</li>
+                <li>Увязка с фасадным решением</li>
+              </ul>
+            </article>
+            <article class="material-card searchable" data-search="полы отделка ремонт обслуживание">
+              <h4>Отделка и полы</h4>
+              <ul>
+                <li>Материалы для учебных и общих зон</li>
+                <li>Паспорта для будущего ремонта</li>
+                <li>База для эксплуатации</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <div class="card panel" data-search="оборудование вентиляция итп лифты гарантия сервис">
+          <h3>Оборудование</h3>
+          <p>Карточки оборудования содержат модель, производителя, срок гарантии и контакт сервисной службы.</p>
+          <table class="table" style="margin-top:12px;">
+            <thead>
+              <tr><th>Оборудование</th><th>Производитель</th><th>Гарантия</th><th>Сервис</th></tr>
+            </thead>
+            <tbody>
+              <tr class="searchable" data-search="вентиляция установка приточно вытяжная">
+                <td>Вентиляционная установка</td><td>Производитель А</td><td>36 мес.</td><td>service@vendor.local</td>
+              </tr>
+              <tr class="searchable" data-search="лифты пассажирские 1000 кг">
+                <td>Пассажирский лифт 1000 кг</td><td>Производитель Б</td><td>24 мес.</td><td>lift@vendor.local</td>
+              </tr>
+              <tr class="searchable" data-search="итп узел теплообмена">
+                <td>ИТП / узел теплообмена</td><td>Производитель В</td><td>24 мес.</td><td>itp@vendor.local</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="ops" class="dashboard-section" data-role="customer operator">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="эксплуатация безопасность то гарантия инструкции">
+          <h3>Эксплуатация</h3>
+          <p>Раздел передаётся при сдаче объекта и помогает школе и техслужбам обслуживать здание без потери данных по материалам и оборудованию.</p>
+          <div class="dashboard-grid-3" style="margin-top:16px;">
+            <div class="info-tile searchable" data-search="инструкции по безопасности"><h4>Безопасность</h4><p>Инструкции, памятки и обязательные регламенты.</p></div>
+            <div class="info-tile searchable" data-search="регламент технического обслуживания то"><h4>Регламенты ТО</h4><p>Плановое обслуживание инженерных систем и оборудования.</p></div>
+            <div class="info-tile searchable" data-search="исполнительная документация акты скрытых работ"><h4>Исполнительная документация</h4><p>Цифровая база актов и подтверждающих материалов.</p></div>
+            <div class="info-tile searchable" data-search="паспорта материалов ремонт"><h4>Материалы для ремонта</h4><p>Паспорта отделочных решений и замещающих позиций.</p></div>
+            <div class="info-tile searchable" data-search="гарантийные сроки"><h4>Гарантии</h4><p>Сроки гарантии и список сервисных контактов.</p></div>
+            <div class="info-tile searchable" data-search="база знаний объекта"><h4>База объекта</h4><p>Исполнительные данные, которые остаются после завершения стройки.</p></div>
+          </div>
+        </div>
+        <div class="card panel" data-search="сервисные контакты эксплуатация оборудование">
+          <h3>Сервисные контакты</h3>
+          <table class="table" style="margin-top:12px;">
+            <thead>
+              <tr><th>Раздел</th><th>Ответственный</th><th>Email</th><th>Телефон</th></tr>
+            </thead>
+            <tbody>
+              <tr class="searchable" data-search="вентиляция сервис">
+                <td>Вентиляция</td><td>Сервисная служба А</td><td>service@vendor.local</td><td>+7 (800) 100-10-10</td>
+              </tr>
+              <tr class="searchable" data-search="лифты сервис">
+                <td>Лифты</td><td>Сервисная служба Б</td><td>lift@vendor.local</td><td>+7 (800) 200-20-20</td>
+              </tr>
+              <tr class="searchable" data-search="итп сервис">
+                <td>ИТП</td><td>Сервисная служба В</td><td>itp@vendor.local</td><td>+7 (800) 300-30-30</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="dashboard-section" style="padding-bottom:70px;">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="контакты гип телефон email горячая линия">
+          <h3>Контакты</h3>
+          <div class="dashboard-grid-3" style="grid-template-columns:repeat(2,1fr);margin-top:16px;">
+            <div class="info-tile"><h4>Горячая линия стройки</h4><p>+7 (800) 000-00-00</p></div>
+            <div class="info-tile"><h4>Email для обращений</h4><p>school600@project.local</p></div>
+            <div class="info-tile"><h4>ГИП</h4><p>project-gip@project.local</p></div>
+            <div class="info-tile"><h4>Локация</h4><p>Ленинградская область, г. Тихвин</p></div>
+          </div>
+        </div>
+        <div class="card panel">
+          <h3>Форма обратной связи</h3>
+          <div class="form-grid" style="margin-top:16px;">
+            <input class="input" type="text" placeholder="Ваше имя">
+            <input class="input" type="email" placeholder="Email или телефон">
+            <select class="select"><option>Тема обращения</option><option>Документация</option><option>Строительство</option><option>Эксплуатация</option></select>
+            <input class="input" type="text" placeholder="Организация">
+            <textarea class="textarea" style="grid-column:1/-1" placeholder="Сообщение"></textarea>
+          </div>
+          <div style="margin-top:16px;"><button class="btn btn-primary">Отправить сообщение</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>
